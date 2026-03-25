@@ -1,0 +1,27 @@
+{
+  "name": "matchmaker-pro",
+  "version": "1.0.0",
+  "description": "AI-Powered Team Collaboration Platform for Jira",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "cd static/hello-world && npm run dev",
+    "lint": "forge lint",
+    "build": "forge build",
+    "deploy": "forge deploy",
+    "install-app": "forge install",
+    "tunnel": "forge tunnel",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "dependencies": {
+    "@forge/api": "^6.4.1",
+    "@forge/resolver": "^1.7.1"
+  },
+  "devDependencies": {
+    "@forge/cli": "latest",
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "private": true
+}

@@ -1,0 +1,35 @@
+modules:
+  function:
+    - key: resolver
+      handler: index.handler
+
+  jira:adminPage:
+    - key: matchmaker-pro
+      title: MatchMaker
+      icon: https://raw.githubusercontent.com/atlassian/forge-ui-assets/main/icons/heart.png
+      resource: matchmaker-ui
+      resolver:
+        function: resolver
+      sections:
+        - header: MatchMaker
+          pages:
+            - title: MatchMaker
+              route: app
+
+
+resources:
+  - key: matchmaker-ui
+    path: static/hello-world/build
+
+app:
+  id: ari:cloud:ecosystem::app/97811f21-8d94-4f31-847b-7117127a270f
+  runtime:
+    name: nodejs24.x
+
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - storage:app
+    - read:project:jira
+    - write:project:jira
